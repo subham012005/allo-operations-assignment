@@ -1,0 +1,5 @@
+node_modules/
+.next/
+.demo-state.json
+.env.local
+*.log

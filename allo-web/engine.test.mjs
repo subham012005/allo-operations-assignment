@@ -1,0 +1,10 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {seed,tick,action} from './engine.mjs';
+const start='2026-12-07T09:00';const fresh=()=>tick(seed(),start);
+test('recurrence 7/15/30',()=>{let s=fresh();for(let [id,actor,due] of [['P7','Employee B','2026-12-14'],['P15','Employee C','2026-12-22'],['P30','Employee D','2027-01-06']]){action(s,{type:'complete',id:id+'@2026-12-07',actor,proof:'TK-1'},start);assert(s.cycles.some(c=>c.id===id+'@'+due))}});
+test('single point completion',()=>{let s=fresh();action(s,{type:'complete',id:'P7@2026-12-07',actor:'Employee B',proof:'TK-1'},start);assert.equal(s.history.length,1)});
+test('daily proof',()=>{let s=fresh();action(s,{type:'complete',id:'D1@2026-12-07',actor:'Employee A',proof:'WhatsApp posted'},start);assert.equal(s.history[0].proof,'WhatsApp posted')});
+test('same day alert',()=>{let s=fresh();tick(s,'2026-12-07T17:15');assert.equal(s.alerts.length,4)});
+test('ack and resolve',()=>{let s=fresh();let now='2026-12-07T17:15',id='P7@2026-12-07';action(s,{type:'ack',id,actor:'Manager'},now);action(s,{type:'complete',id,actor:'Employee B',proof:'TK-1'},now);assert(s.cycles.find(c=>c.id===id).ackAt);tick(s,'2026-12-08T10:00');assert(!s.alerts.some(a=>a.cycle===id&&a.type==='Leadership'))});
+test('leadership escalation',()=>{let s=fresh();tick(s,'2026-12-08T10:00');assert.equal(s.alerts.filter(a=>a.type==='Leadership').length,4)});
+test('timing',()=>{let s=fresh();tick(s,'2026-12-07T17:14');assert.equal(s.alerts.length,0);tick(s,'2026-12-07T17:15');assert.equal(s.alerts.length,4)});
+test('duplicates',()=>{let s=fresh();for(let i=0;i<3;i++)tick(s,'2026-12-08T10:00');assert.equal(s.alerts.length,8);assert.equal(s.cycles.length,4)});
