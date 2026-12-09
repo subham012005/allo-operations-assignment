@@ -1,0 +1,62 @@
+[
+  {
+    "file": "allo-web/package.json",
+    "sourceSHA256": "4e5aeee2a6630dcb1474f6f877604a463d48f49af3b7ee4cc141c33803cd574d"
+  },
+  {
+    "file": "allo-web/package-lock.json",
+    "sourceSHA256": "9588f2a8b76e715c038745c92f4c421dbe3881ce64b96fcc54bd5a76d118373e"
+  },
+  {
+    "file": "allo-web/.gitignore",
+    "sourceSHA256": "ce6b0e19feb6a83d15936fda71e057a1cee447749d0270a1a63002f9b58f1305"
+  },
+  {
+    "file": "allo-web/.env.example",
+    "sourceSHA256": "3ddaeb9f66fd2aa5c83cdebbd833ea11bc916728df1d45e02136ac025d25aa4b"
+  },
+  {
+    "file": "allo-web/Code.gs",
+    "sourceSHA256": "b10c38270c15511e3bc56abc36730537a2cf82f003d3b44083ffe2723ccb88ae"
+  },
+  {
+    "file": "allo-web/engine.mjs",
+    "sourceSHA256": "e2bb56ff33c900fd47444c338c8b7190a9ed2cb1d498ea80554463d8f08bd93e"
+  },
+  {
+    "file": "allo-web/engine.test.mjs",
+    "sourceSHA256": "bb5d801b65f1bfef75ecfb6d84d2c3fd6628ad43cf179f75359fbc28b6c86524"
+  },
+  {
+    "file": "allo-web/apps-script.test.mjs",
+    "sourceSHA256": "1180bef5abf4a9e3fad2b427c4486d309f8b82aa2c2924f206c7c995ec0c5a0e"
+  },
+  {
+    "file": "allo-web/README.md",
+    "sourceSHA256": "ff2c33e14dd1d416cb5e702c9cc489dd1bcd5d7d119c8215e1add160e2805946"
+  },
+  {
+    "file": "allo-web/LIVE_SETUP.md",
+    "sourceSHA256": "297f1ca9bc2e68b7d6ce3f6050c01f9a5f504dc6e073387eae643a29ce189f88"
+  },
+  {
+    "file": "allo-web/verification-evidence.json",
+    "sourceSHA256": "ccd04b888f458168fea45cc659c4fa282ebe6387388da4063c61c8f44f552a87"
+  },
+  {
+    "file": "allo-web/app/layout.js",
+    "sourceSHA256": "20f09bf726a0019ece37b6eaded5f80eeff1fb4197732313d21809ba6a8fd1b9"
+  },
+  {
+    "file": "allo-web/app/page.js",
+    "sourceSHA256": "307617f611ee15705d21bcbacd5255a21e4c222a10bbb900791fac73a546a969"
+  },
+  {
+    "file": "allo-web/app/style.css",
+    "sourceSHA256": "f142f930b81ae1870eefa5fbb4fd61c38b7b8fe277a2c7e4912295d9514245ba"
+  },
+  {
+    "file": "allo-web/app/api/state/route.js",
+    "sourceSHA256": "dac2aa752990fddd82c770ae92c0e6559ee414e444218706000f31697e855aaa"
+  }
+]
