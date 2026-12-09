@@ -1,0 +1,31 @@
+ALLO ASSIGNMENT DEMONSTRATION EVIDENCE
+Captured from the real Google Sheet and Apps Script UI on 9 December 2026.
+These are genuine screenshots, not a video or generated mockups.
+
+Suggested viewing order
+01: All eight acceptance scenarios recorded PASS on 7 December.
+02: Recurring task master (daily, 7-day, 15-day and 30-day tasks).
+03: Completion history: proof, completion timestamp and next due date.
+04: Employee Pending interface: proof entry and completion status.
+05: Manager acknowledgement with timestamp and account.
+06: SENT manager and leadership notification log.
+07: Live SLA settings, approved test recipient and mail enabled.
+08: Installed on-edit and time-based triggers.
+09: Successful recurring background executions on 9 December.
+10: Connected live dashboard.
+11: Dashboard after a fresh real Sheet edit: 5 completed, 1 pending, 3 scheduled.
+12: Fresh dummy daily proof saved and next daily cycle created.
+
+Live primary interface:
+https://docs.google.com/spreadsheets/d/1jwVTJva3biYDh3xdTQW3OeRVx2QmQddTfsEBEYZv7P4/edit
+
+Evidence limitations
+- The acceptance suite used controlled business times to exercise SLA boundaries; its recorded evidence dates are visible. It is not a claim that all scenarios were rerun on the capture date.
+- The SENT log records MailApp delivery calls; this image package does not include an inbox receipt screenshot. Receipt of the earlier approved test emails was verified separately.
+- Test notifications use the approved inbox subham2001sh@gmail.com. Reviewer emails have not been sent.
+- The secret-protected read-only bridge is deployed and verified. Dashboard screenshots use the writable workspace copy at 127.0.0.1:3010; dashboard page/API and Code.gs match the D: project byte for byte. Google Sheets remains the primary editing interface.
+- The D: source was updated and passed installation, 14 tests and production build. The user subsequently configured its private connection and supplied successful live startup output: 9 cycles, 5 completions and 6 alerts. Screenshots show an earlier snapshot, so counts can differ as background processing continues.
+- Nothing has been submitted or shared with the reviewer. Confirm the assignment's sharing requirements separately before submission.
+
+Source code and setup instructions are included in ../allo-web. Private connection credentials are intentionally excluded.
+
